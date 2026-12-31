@@ -91,4 +91,4 @@ jobs:
       - name: Push Docker Image
         run: |
           docker push \
-          818651034210.dkr.ecr.ap-southeast-2.amazonaws.com/node-ci-cd:${{ github.sha }}
+          6818651034210.dkr.ecr.ap-southeast-2.amazonaws.com/node-ci-cd:${{ github.sha }}
