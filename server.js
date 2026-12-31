@@ -6,7 +6,7 @@ app.get("/",(req,res)=>{
 })
 
 app.get("/",(req,res)=>{
-    res.send("Hotel api")
+    res.send("Restaurant api")
 })
 
 app.listen(3000,'0.0.0.0',()=>{
