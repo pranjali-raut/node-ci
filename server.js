@@ -5,6 +5,10 @@ app.get("/",(req,res)=>{
     res.send("Home api")
 })
 
+app.get("/",(req,res)=>{
+    res.send("Hospital api")
+})
+
 app.listen(3000,'0.0.0.0',()=>{
     console.log("server started")
 })
